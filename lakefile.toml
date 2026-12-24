@@ -1,0 +1,9 @@
+name = "RevuzYor"
+defaultTargets = ["RevuzYor"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "RevuzYor"
