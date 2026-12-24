@@ -88,7 +88,7 @@ Work proceeds in book order, page by page, with small commits on each day of wor
 
 | Chapter | Book pages | State |
 |---------|-----------|-------|
-| 0. Preliminaries | 1–13 | 🟨 in progress: results being enumerated into [`docs/LOG.md`](docs/LOG.md) |
+| 0. Preliminaries | 1–14 | 🟨 in progress: results inventoried in [`docs/CH0_INVENTORY.md`](docs/CH0_INVENTORY.md); Lean proofs not started |
 | I – XIII | 15 onward | ⬜ not started |
 
 Several results in Chapter 0 are stated in the book without proof (e.g. the monotone class theorems (2.1)–(2.4), Prokhorov's criterion (5.4)). The log marks these separately and records whether Mathlib already provides them.
