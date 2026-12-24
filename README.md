@@ -15,7 +15,7 @@
 
 [![Lean](https://img.shields.io/badge/Lean-4-5B2C83?style=flat-square&logo=lean&logoColor=white)](https://lean-lang.org)
 [![Mathlib](https://img.shields.io/badge/Mathlib-dependency-2E86C1?style=flat-square)](https://github.com/leanprover-community/mathlib4)
-[![Status](https://img.shields.io/badge/Status-scaffold-E67E22?style=flat-square)](PROGRESS.md)
+[![Status](https://img.shields.io/badge/Status-Chapter%200%20in%20progress-E67E22?style=flat-square)](PROGRESS.md)
 [![License](https://img.shields.io/badge/License-MIT-8B949E?style=flat-square)](LICENSE)
 
 <br/>
@@ -82,9 +82,22 @@ lake build
 
 ---
 
+## Current Status
+
+Work proceeds in book order, page by page, with small commits on each day of work.
+
+| Chapter | Book pages | State |
+|---------|-----------|-------|
+| 0. Preliminaries | 1–13 | 🟨 in progress: results being enumerated into [`docs/LOG.md`](docs/LOG.md) |
+| I – XIII | 15 onward | ⬜ not started |
+
+Several results in Chapter 0 are stated in the book without proof (e.g. the monotone class theorems (2.1)–(2.4), Prokhorov's criterion (5.4)). The log marks these separately and records whether Mathlib already provides them.
+
+---
+
 ## Notes
 
-> The repository contains no text from the book, only Lean statements and proofs plus original commentary. You need your own copy of Revuz & Yor (3rd ed.) to follow along. Chapter modules are currently empty stubs and the project has not yet been built.
+> The repository contains no text from the book, only Lean statements and proofs plus original commentary. You need your own copy of Revuz & Yor (3rd ed.) to follow along. Chapter modules other than Chapter 0 are still empty stubs.
 
 ---
 
